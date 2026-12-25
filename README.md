@@ -1,4 +1,4 @@
-# Hi, I'm Midhun Muraleedharan
+# Hi, I'm Midhun Muraleedharan.
 
 I'm an Electrical and Computer Engineering student interested in artificial intelligence, machine learning, and video games.
 
